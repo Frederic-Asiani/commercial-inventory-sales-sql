@@ -1,0 +1,121 @@
+﻿produit_id,sku,libelle,categorie,fournisseur_id,prix_achat_cent,prix_vente_cent,seuil_alerte
+1,MG-0001,Thé 100 g — Standard 001,Alimentation,5,2160,3215,19
+2,MG-0002,Crème hydratante — Premium 002,Hygiène,6,3070,4760,9
+3,MG-0003,Boisson gazeuse — Standard 003,Boissons,7,855,1160,12
+4,MG-0004,Coton — Standard 004,Hygiène,7,1575,1995,16
+5,MG-0005,Coton — Premium 005,Hygiène,5,320,450,16
+6,MG-0006,Eponge — Éco 006,Entretien,5,1765,2445,17
+7,MG-0007,Dentifrice — Premium 007,Hygiène,4,3705,4590,14
+8,MG-0008,Riz 5 kg — Premium 008,Alimentation,3,3210,4545,9
+9,MG-0009,Jus mangue — Standard 009,Boissons,2,1325,1900,12
+10,MG-0010,Shampooing — Premium 010,Hygiène,8,335,455,20
+11,MG-0011,Boisson gazeuse — Standard 011,Boissons,3,3125,4715,18
+12,MG-0012,Détergent 1 L — Familial 012,Entretien,8,1430,1925,8
+13,MG-0013,Savon de ménage — Familial 013,Entretien,5,3120,4825,8
+14,MG-0014,Lessive poudre — Éco 014,Entretien,8,3435,5115,13
+15,MG-0015,Gel douche — Standard 015,Hygiène,6,2955,4215,13
+16,MG-0016,Gel douche — Standard 016,Hygiène,1,3405,5060,21
+17,MG-0017,Cahier A4 — Standard 017,Bureautique,5,3470,4775,21
+18,MG-0018,Crème hydratante — Standard 018,Hygiène,2,1580,2215,22
+19,MG-0019,Dentifrice — Premium 019,Hygiène,6,1995,2450,13
+20,MG-0020,Désinfectant — Premium 020,Entretien,2,1255,1880,13
+21,MG-0021,Farine de maïs — Premium 021,Alimentation,7,695,870,19
+22,MG-0022,Riz 5 kg — Éco 022,Alimentation,4,2835,4045,24
+23,MG-0023,"Eau 1,5 L — Premium 023",Boissons,5,2895,3680,21
+24,MG-0024,Thé glacé — Premium 024,Boissons,5,2930,4430,9
+25,MG-0025,Haricots secs — Familial 025,Alimentation,8,1295,1560,20
+26,MG-0026,Ramette A4 — Premium 026,Bureautique,4,3235,4965,19
+27,MG-0027,Désinfectant — Familial 027,Entretien,6,1790,2655,24
+28,MG-0028,Crème hydratante — Standard 028,Hygiène,2,2515,3120,19
+29,MG-0029,Thé glacé — Premium 029,Boissons,5,1800,2440,9
+30,MG-0030,Huile 1 L — Familial 030,Alimentation,3,2845,4455,24
+31,MG-0031,Chemise carton — Premium 031,Bureautique,5,2115,3260,23
+32,MG-0032,Thé 100 g — Familial 032,Alimentation,6,2125,2605,11
+33,MG-0033,Lait en poudre — Standard 033,Alimentation,8,2155,3065,14
+34,MG-0034,"Eau 1,5 L — Premium 034",Boissons,2,1245,1600,16
+35,MG-0035,Lait en poudre — Standard 035,Alimentation,5,1000,1345,20
+36,MG-0036,Sucre 1 kg — Premium 036,Alimentation,2,1785,2560,20
+37,MG-0037,Boisson gazeuse — Familial 037,Boissons,1,935,1185,12
+38,MG-0038,Ramette A4 — Familial 038,Bureautique,2,2755,4080,23
+39,MG-0039,Thé glacé — Éco 039,Boissons,5,1485,2280,14
+40,MG-0040,Chemise carton — Standard 040,Bureautique,4,2440,3635,15
+41,MG-0041,Désinfectant — Standard 041,Entretien,1,960,1375,16
+42,MG-0042,Coton — Éco 042,Hygiène,7,1080,1350,18
+43,MG-0043,Coton — Premium 043,Hygiène,8,1230,1925,20
+44,MG-0044,Désinfectant — Premium 044,Entretien,1,1090,1415,8
+45,MG-0045,Biscuits — Familial 045,Alimentation,6,3510,4710,19
+46,MG-0046,Riz 5 kg — Éco 046,Alimentation,5,2105,3265,8
+47,MG-0047,Gel douche — Éco 047,Hygiène,2,345,475,23
+48,MG-0048,Farine de maïs — Éco 048,Alimentation,2,1295,1850,15
+49,MG-0049,Papier hygiénique — Standard 049,Entretien,6,1800,2525,13
+50,MG-0050,Jus mangue — Premium 050,Boissons,4,1245,1525,11
+51,MG-0051,Chemise carton — Familial 051,Bureautique,1,3660,4385,17
+52,MG-0052,Eau 500 ml — Premium 052,Boissons,4,965,1475,9
+53,MG-0053,Jus mangue — Éco 053,Boissons,8,1285,1880,19
+54,MG-0054,Détergent 1 L — Premium 054,Entretien,1,630,805,18
+55,MG-0055,Boisson gazeuse — Familial 055,Boissons,2,2715,3805,14
+56,MG-0056,Lessive poudre — Standard 056,Entretien,3,1250,1495,23
+57,MG-0057,Détergent 1 L — Premium 057,Entretien,5,805,1070,22
+58,MG-0058,Lait en poudre — Familial 058,Alimentation,4,795,1090,17
+59,MG-0059,Désinfectant — Familial 059,Entretien,8,3620,4725,10
+60,MG-0060,"Eau 1,5 L — Éco 060",Boissons,8,1525,2195,18
+61,MG-0061,Boisson gazeuse — Standard 061,Boissons,1,805,1095,23
+62,MG-0062,Thé 100 g — Standard 062,Alimentation,6,3190,4765,22
+63,MG-0063,Détergent 1 L — Standard 063,Entretien,4,3665,4930,22
+64,MG-0064,Lessive poudre — Standard 064,Entretien,5,930,1120,10
+65,MG-0065,Crème hydratante — Premium 065,Hygiène,7,775,1010,8
+66,MG-0066,Haricots secs — Familial 066,Alimentation,7,1080,1290,24
+67,MG-0067,Café 250 g — Éco 067,Alimentation,6,3600,5440,16
+68,MG-0068,Eponge — Éco 068,Entretien,3,2305,3360,18
+69,MG-0069,Brosse à dents — Standard 069,Hygiène,4,2065,2720,23
+70,MG-0070,Crème hydratante — Premium 070,Hygiène,7,3645,5595,18
+71,MG-0071,Dentifrice — Familial 071,Hygiène,6,3525,5255,19
+72,MG-0072,Haricots secs — Premium 072,Alimentation,2,2280,2760,11
+73,MG-0073,Pâtes 500 g — Premium 073,Alimentation,3,3250,4445,20
+74,MG-0074,Shampooing — Éco 074,Hygiène,7,3685,5040,13
+75,MG-0075,Liquide vaisselle — Éco 075,Entretien,8,2975,4350,10
+76,MG-0076,Gel douche — Éco 076,Hygiène,4,3625,4355,13
+77,MG-0077,Désinfectant — Premium 077,Entretien,6,3635,5250,16
+78,MG-0078,Savon de ménage — Familial 078,Entretien,5,1110,1700,21
+79,MG-0079,Jus mangue — Standard 079,Boissons,8,985,1345,24
+80,MG-0080,Désinfectant — Premium 080,Entretien,4,3385,5285,15
+81,MG-0081,Huile 1 L — Éco 081,Alimentation,7,1305,1955,15
+82,MG-0082,Savon de ménage — Éco 082,Entretien,8,780,1210,24
+83,MG-0083,Désinfectant — Familial 083,Entretien,4,1445,1910,21
+84,MG-0084,Thé glacé — Familial 084,Boissons,4,3780,5485,8
+85,MG-0085,"Eau 1,5 L — Standard 085",Boissons,3,2980,4185,15
+86,MG-0086,Ramette A4 — Standard 086,Bureautique,5,3435,4840,11
+87,MG-0087,Thé 100 g — Familial 087,Alimentation,7,1855,2235,24
+88,MG-0088,Stylo bleu — Standard 088,Bureautique,3,1900,2860,8
+89,MG-0089,Biscuits — Familial 089,Alimentation,5,375,585,17
+90,MG-0090,Eponge — Standard 090,Entretien,6,3425,4375,14
+91,MG-0091,Riz 5 kg — Standard 091,Alimentation,4,2200,2730,9
+92,MG-0092,Gel douche — Familial 092,Hygiène,7,3760,5875,20
+93,MG-0093,Liquide vaisselle — Standard 093,Entretien,8,420,600,8
+94,MG-0094,Lessive poudre — Premium 094,Entretien,1,335,475,13
+95,MG-0095,Jus mangue — Familial 095,Boissons,5,615,925,17
+96,MG-0096,Shampooing — Standard 096,Hygiène,1,3325,4630,11
+97,MG-0097,Désinfectant — Familial 097,Entretien,2,790,1155,12
+98,MG-0098,Boisson gazeuse — Premium 098,Boissons,5,3335,4280,16
+99,MG-0099,Papier hygiénique — Standard 099,Entretien,5,490,660,8
+100,MG-0100,Eponge — Familial 100,Entretien,4,1365,2030,24
+101,MG-0101,Désinfectant — Premium 101,Entretien,2,1420,1935,16
+102,MG-0102,Détergent 1 L — Premium 102,Entretien,3,3560,5165,8
+103,MG-0103,Jus orange — Familial 103,Boissons,3,3565,5495,20
+104,MG-0104,Thé glacé — Standard 104,Boissons,5,3050,3740,19
+105,MG-0105,Crème hydratante — Familial 105,Hygiène,1,1365,1970,21
+106,MG-0106,Sucre 1 kg — Premium 106,Alimentation,8,340,455,16
+107,MG-0107,Ramette A4 — Premium 107,Bureautique,1,1095,1610,13
+108,MG-0108,Chemise carton — Éco 108,Bureautique,7,2420,3045,17
+109,MG-0109,Lessive poudre — Familial 109,Entretien,2,3600,4880,10
+110,MG-0110,Boisson gazeuse — Premium 110,Boissons,5,885,1075,10
+111,MG-0111,Haricots secs — Standard 111,Alimentation,3,2395,3050,22
+112,MG-0112,Chemise carton — Éco 112,Bureautique,1,460,635,10
+113,MG-0113,Jus orange — Familial 113,Boissons,6,2250,2870,16
+114,MG-0114,Chemise carton — Standard 114,Bureautique,6,1395,1995,12
+115,MG-0115,Cahier A4 — Premium 115,Bureautique,3,2815,3720,15
+116,MG-0116,Marqueur — Éco 116,Bureautique,1,2615,3135,11
+117,MG-0117,Lessive poudre — Premium 117,Entretien,4,3135,4170,9
+118,MG-0118,Chemise carton — Familial 118,Bureautique,5,1310,1930,21
+119,MG-0119,Coton — Familial 119,Hygiène,3,2445,2910,24
+120,MG-0120,Brosse à dents — Premium 120,Hygiène,2,145,180,15

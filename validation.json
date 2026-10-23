@@ -1,0 +1,17 @@
+{
+  "integrity": "ok",
+  "foreign_key_violations": [],
+  "negative_stock_rows": 0,
+  "table_rows": {
+    "magasins": 5,
+    "fournisseurs": 8,
+    "produits": 120,
+    "stock_initial": 600,
+    "commandes_achats": 350,
+    "lignes_achats": 875,
+    "ventes": 2750,
+    "lignes_ventes": 6885,
+    "ajustements": 125
+  },
+  "sql_queries_tested": 8
+}

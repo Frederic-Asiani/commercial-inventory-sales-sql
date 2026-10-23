@@ -1,0 +1,499 @@
+[
+  {
+    "analyse": "01 · Stock disponible par magasin et article",
+    "colonnes": [
+      "magasin",
+      "sku",
+      "libelle",
+      "stock_unites",
+      "seuil_alerte",
+      "statut"
+    ],
+    "nb_lignes": 25,
+    "premieres_lignes": [
+      {
+        "magasin": "Gombe Centre",
+        "sku": "MG-0019",
+        "libelle": "Dentifrice — Premium 019",
+        "stock_unites": 0,
+        "seuil_alerte": 13,
+        "statut": "À réapprovisionner"
+      },
+      {
+        "magasin": "Gombe Centre",
+        "sku": "MG-0043",
+        "libelle": "Coton — Premium 043",
+        "stock_unites": 0,
+        "seuil_alerte": 20,
+        "statut": "À réapprovisionner"
+      },
+      {
+        "magasin": "Gombe Centre",
+        "sku": "MG-0072",
+        "libelle": "Haricots secs — Premium 072",
+        "stock_unites": 0,
+        "seuil_alerte": 11,
+        "statut": "À réapprovisionner"
+      },
+      {
+        "magasin": "Victoire",
+        "sku": "MG-0001",
+        "libelle": "Thé 100 g — Standard 001",
+        "stock_unites": 0,
+        "seuil_alerte": 19,
+        "statut": "À réapprovisionner"
+      },
+      {
+        "magasin": "Victoire",
+        "sku": "MG-0006",
+        "libelle": "Eponge — Éco 006",
+        "stock_unites": 0,
+        "seuil_alerte": 17,
+        "statut": "À réapprovisionner"
+      },
+      {
+        "magasin": "Victoire",
+        "sku": "MG-0046",
+        "libelle": "Riz 5 kg — Éco 046",
+        "stock_unites": 0,
+        "seuil_alerte": 8,
+        "statut": "À réapprovisionner"
+      },
+      {
+        "magasin": "Victoire",
+        "sku": "MG-0051",
+        "libelle": "Chemise carton — Familial 051",
+        "stock_unites": 0,
+        "seuil_alerte": 17,
+        "statut": "À réapprovisionner"
+      },
+      {
+        "magasin": "Victoire",
+        "sku": "MG-0069",
+        "libelle": "Brosse à dents — Standard 069",
+        "stock_unites": 0,
+        "seuil_alerte": 23,
+        "statut": "À réapprovisionner"
+      }
+    ]
+  },
+  {
+    "analyse": "02 · Réapprovisionnement prioritaire",
+    "colonnes": [
+      "magasin",
+      "sku",
+      "stock_unites",
+      "seuil_alerte",
+      "quantite_suggeree"
+    ],
+    "nb_lignes": 20,
+    "premieres_lignes": [
+      {
+        "magasin": "N’djili",
+        "sku": "MG-0030",
+        "stock_unites": 0,
+        "seuil_alerte": 24,
+        "quantite_suggeree": 48
+      },
+      {
+        "magasin": "Victoire",
+        "sku": "MG-0087",
+        "stock_unites": 0,
+        "seuil_alerte": 24,
+        "quantite_suggeree": 48
+      },
+      {
+        "magasin": "Victoire",
+        "sku": "MG-0069",
+        "stock_unites": 0,
+        "seuil_alerte": 23,
+        "quantite_suggeree": 46
+      },
+      {
+        "magasin": "N’djili",
+        "sku": "MG-0069",
+        "stock_unites": 1,
+        "seuil_alerte": 23,
+        "quantite_suggeree": 45
+      },
+      {
+        "magasin": "Gombe Centre",
+        "sku": "MG-0022",
+        "stock_unites": 4,
+        "seuil_alerte": 24,
+        "quantite_suggeree": 44
+      },
+      {
+        "magasin": "Matete",
+        "sku": "MG-0079",
+        "stock_unites": 4,
+        "seuil_alerte": 24,
+        "quantite_suggeree": 44
+      },
+      {
+        "magasin": "N’djili",
+        "sku": "MG-0062",
+        "stock_unites": 0,
+        "seuil_alerte": 22,
+        "quantite_suggeree": 44
+      },
+      {
+        "magasin": "Marché de la Liberté",
+        "sku": "MG-0017",
+        "stock_unites": 0,
+        "seuil_alerte": 21,
+        "quantite_suggeree": 42
+      }
+    ]
+  },
+  {
+    "analyse": "03 · Chiffre d’affaires et marge brute mensuels",
+    "colonnes": [
+      "mois",
+      "ca_usd",
+      "marge_brute_usd",
+      "taux_marge_pct"
+    ],
+    "nb_lignes": 9,
+    "premieres_lignes": [
+      {
+        "mois": "2026-01",
+        "ca_usd": 84014.4,
+        "marge_brute_usd": 23529.25,
+        "taux_marge_pct": 28.01
+      },
+      {
+        "mois": "2026-02",
+        "ca_usd": 68820.4,
+        "marge_brute_usd": 19357.6,
+        "taux_marge_pct": 28.13
+      },
+      {
+        "mois": "2026-03",
+        "ca_usd": 84793.65,
+        "marge_brute_usd": 23754.95,
+        "taux_marge_pct": 28.02
+      },
+      {
+        "mois": "2026-04",
+        "ca_usd": 67224.85,
+        "marge_brute_usd": 18779.6,
+        "taux_marge_pct": 27.94
+      },
+      {
+        "mois": "2026-05",
+        "ca_usd": 82005.5,
+        "marge_brute_usd": 22773.75,
+        "taux_marge_pct": 27.77
+      },
+      {
+        "mois": "2026-06",
+        "ca_usd": 71184.6,
+        "marge_brute_usd": 20485.1,
+        "taux_marge_pct": 28.78
+      },
+      {
+        "mois": "2026-07",
+        "ca_usd": 77604.9,
+        "marge_brute_usd": 21936.35,
+        "taux_marge_pct": 28.27
+      },
+      {
+        "mois": "2026-08",
+        "ca_usd": 77366.95,
+        "marge_brute_usd": 22125.65,
+        "taux_marge_pct": 28.6
+      }
+    ]
+  },
+  {
+    "analyse": "04 · Produits ABC selon contribution au chiffre d’affaires",
+    "colonnes": [
+      "sku",
+      "libelle",
+      "ca_usd",
+      "part_cumule_pct",
+      "classe"
+    ],
+    "nb_lignes": 25,
+    "premieres_lignes": [
+      {
+        "sku": "MG-0077",
+        "libelle": "Désinfectant — Premium 077",
+        "ca_usd": 13125.0,
+        "part_cumule_pct": 1.9,
+        "classe": "A"
+      },
+      {
+        "sku": "MG-0080",
+        "libelle": "Désinfectant — Premium 080",
+        "ca_usd": 12736.85,
+        "part_cumule_pct": 3.75,
+        "classe": "A"
+      },
+      {
+        "sku": "MG-0084",
+        "libelle": "Thé glacé — Familial 084",
+        "ca_usd": 12450.95,
+        "part_cumule_pct": 5.55,
+        "classe": "A"
+      },
+      {
+        "sku": "MG-0092",
+        "libelle": "Gel douche — Familial 092",
+        "ca_usd": 11985.0,
+        "part_cumule_pct": 7.29,
+        "classe": "A"
+      },
+      {
+        "sku": "MG-0103",
+        "libelle": "Jus orange — Familial 103",
+        "ca_usd": 11979.1,
+        "part_cumule_pct": 9.03,
+        "classe": "A"
+      },
+      {
+        "sku": "MG-0024",
+        "libelle": "Thé glacé — Premium 024",
+        "ca_usd": 11739.5,
+        "part_cumule_pct": 10.73,
+        "classe": "A"
+      },
+      {
+        "sku": "MG-0017",
+        "libelle": "Cahier A4 — Standard 017",
+        "ca_usd": 11173.5,
+        "part_cumule_pct": 12.35,
+        "classe": "A"
+      },
+      {
+        "sku": "MG-0026",
+        "libelle": "Ramette A4 — Premium 026",
+        "ca_usd": 10724.4,
+        "part_cumule_pct": 13.91,
+        "classe": "A"
+      }
+    ]
+  },
+  {
+    "analyse": "05 · Analyse des écarts de stock",
+    "colonnes": [
+      "magasin",
+      "motif",
+      "operations",
+      "unites_net",
+      "valeur_cout_usd"
+    ],
+    "nb_lignes": 7,
+    "premieres_lignes": [
+      {
+        "magasin": "Gombe Centre",
+        "motif": "Correction inventaire",
+        "operations": 1,
+        "unites_net": 1,
+        "valeur_cout_usd": 35.25
+      },
+      {
+        "magasin": "Gombe Centre",
+        "motif": "Écart inventaire",
+        "operations": 20,
+        "unites_net": -42,
+        "valeur_cout_usd": -896.2
+      },
+      {
+        "magasin": "Marché de la Liberté",
+        "motif": "Écart inventaire",
+        "operations": 21,
+        "unites_net": -46,
+        "valeur_cout_usd": -1143.25
+      },
+      {
+        "magasin": "Matete",
+        "motif": "Écart inventaire",
+        "operations": 28,
+        "unites_net": -61,
+        "valeur_cout_usd": -1427.0
+      },
+      {
+        "magasin": "N’djili",
+        "motif": "Écart inventaire",
+        "operations": 24,
+        "unites_net": -48,
+        "valeur_cout_usd": -965.55
+      },
+      {
+        "magasin": "Victoire",
+        "motif": "Correction inventaire",
+        "operations": 1,
+        "unites_net": 1,
+        "valeur_cout_usd": 3.75
+      },
+      {
+        "magasin": "Victoire",
+        "motif": "Écart inventaire",
+        "operations": 30,
+        "unites_net": -59,
+        "valeur_cout_usd": -1149.9
+      }
+    ]
+  },
+  {
+    "analyse": "06 · Chiffre d’affaires et marge par canal",
+    "colonnes": [
+      "canal",
+      "tickets",
+      "ca_usd",
+      "marge_brute_usd"
+    ],
+    "nb_lignes": 3,
+    "premieres_lignes": [
+      {
+        "canal": "Boutique",
+        "tickets": 1389,
+        "ca_usd": 349180.45,
+        "marge_brute_usd": 97503.4
+      },
+      {
+        "canal": "En ligne",
+        "tickets": 680,
+        "ca_usd": 174295.65,
+        "marge_brute_usd": 49322.6
+      },
+      {
+        "canal": "Livraison",
+        "tickets": 681,
+        "ca_usd": 166236.3,
+        "marge_brute_usd": 47333.6
+      }
+    ]
+  },
+  {
+    "analyse": "07 · Délais fournisseurs : commande vers réception",
+    "colonnes": [
+      "fournisseur",
+      "commandes",
+      "delai_moyen_jours",
+      "delai_cible_jours"
+    ],
+    "nb_lignes": 8,
+    "premieres_lignes": [
+      {
+        "fournisseur": "Fournisseur local 03",
+        "commandes": 49,
+        "delai_moyen_jours": 9.3,
+        "delai_cible_jours": 6
+      },
+      {
+        "fournisseur": "Fournisseur local 08",
+        "commandes": 35,
+        "delai_moyen_jours": 8.7,
+        "delai_cible_jours": 8
+      },
+      {
+        "fournisseur": "Fournisseur local 06",
+        "commandes": 44,
+        "delai_moyen_jours": 8.7,
+        "delai_cible_jours": 6
+      },
+      {
+        "fournisseur": "Fournisseur local 02",
+        "commandes": 42,
+        "delai_moyen_jours": 8.6,
+        "delai_cible_jours": 7
+      },
+      {
+        "fournisseur": "Fournisseur local 04",
+        "commandes": 56,
+        "delai_moyen_jours": 8.2,
+        "delai_cible_jours": 11
+      },
+      {
+        "fournisseur": "Fournisseur local 01",
+        "commandes": 38,
+        "delai_moyen_jours": 8.0,
+        "delai_cible_jours": 7
+      },
+      {
+        "fournisseur": "Fournisseur local 07",
+        "commandes": 41,
+        "delai_moyen_jours": 7.5,
+        "delai_cible_jours": 12
+      },
+      {
+        "fournisseur": "Fournisseur local 05",
+        "commandes": 45,
+        "delai_moyen_jours": 7.3,
+        "delai_cible_jours": 8
+      }
+    ]
+  },
+  {
+    "analyse": "08 · Couverture de stock estimée sur ventes 90 derniers jours",
+    "colonnes": [
+      "magasin",
+      "sku",
+      "stock_unites",
+      "ventes_90j",
+      "jours_couverture"
+    ],
+    "nb_lignes": 25,
+    "premieres_lignes": [
+      {
+        "magasin": "Gombe Centre",
+        "sku": "MG-0043",
+        "stock_unites": 0,
+        "ventes_90j": 8,
+        "jours_couverture": 0.0
+      },
+      {
+        "magasin": "Gombe Centre",
+        "sku": "MG-0072",
+        "stock_unites": 0,
+        "ventes_90j": 10,
+        "jours_couverture": 0.0
+      },
+      {
+        "magasin": "Marché de la Liberté",
+        "sku": "MG-0095",
+        "stock_unites": 0,
+        "ventes_90j": 7,
+        "jours_couverture": 0.0
+      },
+      {
+        "magasin": "Marché de la Liberté",
+        "sku": "MG-0098",
+        "stock_unites": 0,
+        "ventes_90j": 6,
+        "jours_couverture": 0.0
+      },
+      {
+        "magasin": "Marché de la Liberté",
+        "sku": "MG-0099",
+        "stock_unites": 0,
+        "ventes_90j": 12,
+        "jours_couverture": 0.0
+      },
+      {
+        "magasin": "Matete",
+        "sku": "MG-0025",
+        "stock_unites": 0,
+        "ventes_90j": 18,
+        "jours_couverture": 0.0
+      },
+      {
+        "magasin": "Matete",
+        "sku": "MG-0052",
+        "stock_unites": 0,
+        "ventes_90j": 18,
+        "jours_couverture": 0.0
+      },
+      {
+        "magasin": "Matete",
+        "sku": "MG-0060",
+        "stock_unites": 0,
+        "ventes_90j": 8,
+        "jours_couverture": 0.0
+      }
+    ]
+  }
+]
