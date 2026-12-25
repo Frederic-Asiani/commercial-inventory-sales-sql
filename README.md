@@ -70,3 +70,9 @@ L’analyse ABC repose sur le chiffre d’affaires simulé, pas sur la marge. Le
 
 ---
 **Freddy Asiani** · Finance & politiques publiques · [LinkedIn](https://www.linkedin.com/in/freddy-asiani/) · [Portfolio](https://frederic-asiani.github.io/index.html)
+
+## Contrôle qualité & périmètre / Quality review
+
+Toutes les ventes sont appariées aux sorties fournies ; aucun stock sous seuil n’est observé dans le jeu, qui n’exerce donc pas le scénario d’alerte. Prix/coûts constants et inventaire physique absent.
+
+[Contrôles réalisés, limites et améliorations](https://frederic-asiani.github.io/projets/04-stocks-commerce/#qualite).
